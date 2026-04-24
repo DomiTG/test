@@ -93,7 +93,7 @@ class GeoJSONImporter(BaseImporter):
             parcel_type=props.get("parcel_type") or props.get("druh_pozemku"),
             area_m2=props.get("area_m2") or props.get("vymera"),
             geom=from_shape(
-                __import__("shapely.wkt", fromlist=["loads"]).loads(geom_wkt),
+                shapely_wkt.loads(geom_wkt),
                 srid=5514,
             ),
         )
