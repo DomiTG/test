@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "_fixture_note": "TEST FIXTURE - synthetic data for automated tests only, not real cadastral data",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [14.4200, 50.0870],
+            [14.4210, 50.0870],
+            [14.4210, 50.0880],
+            [14.4200, 50.0880],
+            [14.4200, 50.0870]
+          ]
+        ]
+      },
+      "properties": {
+        "_fixture_note": "TEST FIXTURE - not real cadastral data",
+        "parcel_number": "1234/5",
+        "land_use": "Zastavěná plocha a nádvoří",
+        "land_use_code": "13",
+        "parcel_type": "stavební parcela",
+        "area_m2": 850
+      }
+    }
+  ]
+}

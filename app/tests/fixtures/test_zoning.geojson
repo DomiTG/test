@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "_fixture_note": "TEST FIXTURE - synthetic zoning data for automated tests only, not real planning data",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [14.4195, 50.0865],
+            [14.4215, 50.0865],
+            [14.4215, 50.0885],
+            [14.4195, 50.0885],
+            [14.4195, 50.0865]
+          ]
+        ]
+      },
+      "properties": {
+        "_fixture_note": "TEST FIXTURE - not real planning data",
+        "zone_code": "BI",
+        "zone_name": "Bydlení individuální",
+        "zone_category": "BI",
+        "allowed_uses": ["rodinné domy", "zahrady"],
+        "prohibited_uses": ["průmysl", "sklady"]
+      }
+    }
+  ]
+}
